@@ -294,10 +294,10 @@ importers:
         version: 5.1.0
       express-rate-limit:
         specifier: ^8.2.1
-        version: 8.2.1(express@5.1.0)
+        version: 8.7.5(express@5.1.0)
       rate-limit-redis:
         specifier: ^4.3.0
-        version: 4.3.0(express-rate-limit@8.2.1(express@5.1.0))
+        version: 4.3.0(express-rate-limit@8.7.5(express@5.1.0))
       undici:
         specifier: ^7.16.0
         version: 7.16.0
@@ -2934,8 +2934,8 @@ packages:
   expr-eval@2.0.2:
     resolution: {integrity: sha512-4EMSHGOPSwAfBiibw3ndnP0AvjDWLsMvGOvWEZ2F96IGk0bIVdjQisOHxReSkE13mHcfbuCiXw+G4y0zv6N8Eg==}
 
-  express-rate-limit@8.2.1:
-    resolution: {integrity: sha512-PCZEIEIxqwhzw4KF0n7QF4QqruVTcF73O5kFKUnGOyjbCCgizBBiFaYpd/fnBLUMPw/BWw9OsiN7GgrNYr7j6g==}
+  express-rate-limit@8.7.5:
+    resolution: {integrity: sha512-wi+v38cx2EqD0JnhE/e74o5tFqKWUOAPFJIgyEiqJ8v2MNpoOAA3kI2hXYOI+YM+HE5yqbdAlVxm2GqOIeYOgA==}
     engines: {node: '>= 16'}
     peerDependencies:
       express: '>= 4.11'
@@ -3270,8 +3270,8 @@ packages:
     resolution: {integrity: sha512-4gd7VpWNQNB4UKKCFFVcp1AVv+FMOgs9NKzjHKusc8jTMhd5eL1NqQqOpE0KzMds804/yHlglp3uxgluOqAPLw==}
     engines: {node: '>= 0.4'}
 
-  ip-address@10.0.1:
-    resolution: {integrity: sha512-NWv9YLW4PoW2B7xtzaS3NCot75m6nK7Icdv0o3lfMceJVRfSoQwqD4wEH5rLwoKJwUiZ/rfpiVBhnaF0FK4HoA==}
+  ip-address@10.7.4:
+    resolution: {integrity: sha512-DWBMKyeM25D70nrIiTkgQth59/G+naKOTep6huF9j+GmeK3DMD60Zvxg5d5qQnz+38AHgou6ean2LECX+lrKDg==}
     engines: {node: '>= 12'}
 
   ip-address@9.0.5:
@@ -7766,10 +7766,13 @@ snapshots:
 
   expr-eval@2.0.2: {}
 
-  express-rate-limit@8.2.1(express@5.1.0):
+  express-rate-limit@8.7.5(express@5.1.0):
     dependencies:
+      debug: 4.4.3
       express: 5.1.0
-      ip-address: 10.0.1
+      ip-address: 10.7.4
+    transitivePeerDependencies:
+      - supports-color
 
   express@5.1.0:
     dependencies:
@@ -8174,7 +8177,7 @@ snapshots:
       hasown: 2.0.2
       side-channel: 1.1.0
 
-  ip-address@10.0.1: {}
+  ip-address@10.7.4: {}
 
   ip-address@9.0.5:
     dependencies:
@@ -9294,9 +9297,9 @@ snapshots:
 
   range-parser@1.2.1: {}
 
-  rate-limit-redis@4.3.0(express-rate-limit@8.2.1(express@5.1.0)):
+  rate-limit-redis@4.3.0(express-rate-limit@8.7.5(express@5.1.0)):
     dependencies:
-      express-rate-limit: 8.2.1(express@5.1.0)
+      express-rate-limit: 8.7.5(express@5.1.0)
 
   raw-body@3.0.2:
     dependencies:
